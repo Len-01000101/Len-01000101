@@ -1,5 +1,5 @@
   <h1>
-    Bio:<img src="https://gh-stats.com/api/Len-01000101" align="right" style="z-index:1">
+    Bio:<img src="https://gh-stats.com/api/Len-01000101" align="right" z-index="1">
   </h1>
   <p align=right>
     Hello! I'm Everett, I'm a 15 year old Sophomore currently enrolled in <code>static public school CedarFallsHS()</code> [C# pun]<br>
