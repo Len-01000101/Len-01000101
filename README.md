@@ -1,6 +1,7 @@
-  <h1>
-    Bio:<img src="https://gh-stats.com/api/Len-01000101" align="right" z-index="1">
-  </h1>
+<h1>
+  Bio:<img src="https://gh-stats.com/api/Len-01000101" align="right" z-index="1">
+</h1>
+<div z-index="0">
   <p align=right>
     Hello! I'm Everett, I'm a 15 year old Sophomore currently enrolled in <code>static public school CedarFallsHS()</code> [C# pun]<br>
     I'm very creative and LOVE making cool new thingys! I love to learn and do the <code>Mathf.Abs(float.MaxValue);</code> [More C# puns]<br>
@@ -31,3 +32,4 @@
   <b>
     At long last... Pi-thon (<a href="https://docs.python.org/release/3.14.1/whatsnew/changelog.html">Python Ver. 3.14.1</a>)
   </b>
+</div>
