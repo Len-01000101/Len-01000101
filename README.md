@@ -12,8 +12,10 @@
       <li>IBM</li>
       <li>Mozilla</li>
       <li>Nvidia</li>
+      <li>Oracle</li>
       <li>Google (Like that movie, The Internship &lt;3)</li>
       <li>Microsoft</li>
+      <li>CD PROJEKT RED</li>
       <li>Valve [My final goal]</li>
    </ul>
 
